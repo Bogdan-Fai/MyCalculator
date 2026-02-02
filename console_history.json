@@ -1,0 +1,12 @@
+{
+  "timestamp": "2025-11-28 17:41:25",
+  "operation": "1 + 2",
+  "result": 3.0,
+  "mode": "console"
+}
+{
+  "timestamp": "2026-01-19 14:41:45",
+  "operation": "4 + 2",
+  "result": 6.0,
+  "mode": "console"
+}
